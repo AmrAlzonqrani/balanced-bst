@@ -1,5 +1,5 @@
 {
-  "name": "fuzzy-funicular",
+  "name": "balanced-bst",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AmrAlzonqrani/fuzzy-funicular.git"
+    "url": "git+https://github.com/AmrAlzonqrani/balanced-bst.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/AmrAlzonqrani/fuzzy-funicular/issues"
+    "url": "https://github.com/AmrAlzonqrani/balanced-bst/issues"
   },
-  "homepage": "https://github.com/AmrAlzonqrani/fuzzy-funicular#readme",
+  "homepage": "https://github.com/AmrAlzonqrani/balanced-bst#readme",
   "devDependencies": {
     "@babel/preset-env": "^7.29.7",
     "@eslint/js": "^10.0.1",
